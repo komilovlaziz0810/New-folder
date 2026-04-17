@@ -1,0 +1,27 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    height: 100%;
+}
+
+.orabturuvchi {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 24px;
+    height: 743px;
+    width: 1218px;
+    margin-top: 220px;
+}
+
+.chap {
+    background-color: #3949AB;
+    width: 732px;
+    height: 743px;
+    
+}
